@@ -14,7 +14,8 @@ My work sits at the intersection of AI safety and clinical decision support (CDS
 
 ## Recent News
 
-- **Nov. 2026** First author paper on [pregnancy complication prediction](https://www.nature.com/articles/s44528-026-00051-0) out in Nature Health Comms!
+- **Nov. 2026** Read my feature in [Jameel clinic's November newsletter](https://www.linkedin.com/pulse/november-2026-aihealthmit-2olve/)!
+- **Nov. 2026** First author paper on [pregnancy complication prediction](https://www.nature.com/articles/s44528-026-00051-0) out in Nature Health Comms! Read about it on [MIT News](https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203) or in [Kaiser Permanente's newsletter](https://divisionofresearch.kaiserpermanente.org/ehr-predict-preg-complications/) 
 - **Oct. 2026** First author paper on [discovering unanticipated associations in VLMs](https://arxiv.org/abs/2610.23979) out on arXiv!
 - **Mar. 2026:** Co-authored paper on [LLM non-affirmation behaviors](https://arxiv.org/abs/2502.19463) for human rights accepted into FAccT 2026!
 - **Mar. 2026:** Recipient of the Roger G. Mark Outstanding Service Award for the co-founding and development of the IMES Bookclub for discussions focused on healthcare reform and medical crises.
